@@ -1,0 +1,31 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+ENV/
+
+# Configuration and secrets (CRITICAL: Do not push credentials to GitHub!)
+.env
+backend/.env
+serviceAccountKey.json
+backend/serviceAccountKey.json
+*.local
+
+# Editor and IDE configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+Thumbs.db
+db.json
+ehthumbs.db
+Desktop.ini
+.DS_Store
